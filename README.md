@@ -13,7 +13,7 @@
 
 - 💬 Ask me about **Data Engineering, Spark, Airflow, Kafka, Snowflake, BigQuery**
 
-- 📫 How to reach me **alibangash.work@gmail.com**
+- 📫 How to reach me **musaf.mkhan@gmail.com**
 
 - ⚡ Fun fact **I turn messy data into clean, scalable systems 😄**
 
